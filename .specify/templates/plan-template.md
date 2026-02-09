@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Web Standards**: Feature uses HTML5 semantic markup, CSS3, modern JavaScript (ES2021+)
+- [ ] **Performance**: Estimated impact on Core Web Vitals assessed; targets FCP ≤2s, CLS ≤0.1, LCP ≤4s
+- [ ] **Responsive Design**: Mobile-first approach confirmed; tested at 320px minimum; touch targets ≥48px
+- [ ] **Accessibility**: WCAG 2.1 AA compliance plan included; keyboard navigation, screen reader support verified
+- [ ] **Content/Metadata**: Episode metadata structure, RSS feed generation, schema.org markup planned
 
 ## Project Structure
 

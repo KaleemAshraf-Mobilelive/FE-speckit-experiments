@@ -16,6 +16,12 @@ description: "Task list template for feature implementation"
 
 - **[P]**: Can run in parallel (different files, no dependencies)
 - **[Story]**: Which user story this task belongs to (e.g., US1, US2, US3)
+- **[Principles]**: Tasks MUST verify compliance with constitution principles:
+  - ✅ **Web Standards**: HTML5/CSS3 validation pass, TypeScript strict mode
+  - ✅ **Performance**: Lighthouse score maintained ≥90, bundle size analyzed
+  - ✅ **Responsive**: Tested at 320px, 768px, 1024px breakpoints
+  - ✅ **Accessibility**: axe-core audit pass, keyboard navigation verified
+  - ✅ **Content/Metadata**: RSS feed items valid, schema.org markup verified
 - Include exact file paths in descriptions
 
 ## Path Conventions

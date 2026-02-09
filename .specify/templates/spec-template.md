@@ -89,6 +89,9 @@
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-006**: Interface MUST be keyboard-navigable and screen-reader compatible (WCAG 2.1 AA)
+- **FR-007**: System MUST serve content with optimized performance (FCP ≤2s on 4G; CLS ≤0.1)
+- **FR-008**: Feature MUST be responsive and functional on mobile (320px+), tablet, and desktop viewports
 
 *Example of marking unclear requirements:*
 
